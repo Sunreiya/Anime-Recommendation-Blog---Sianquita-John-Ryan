@@ -1,3 +1,5 @@
+/* box sizing */
+
 *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
@@ -20,6 +22,8 @@ img {
     height: auto;
 }
 
+/*Design Spec Variables*/
+
 :root {
     --color-cyan: #38BDF8;
     --color-sky-blue: #C1E0FF;
@@ -28,7 +32,7 @@ img {
     --color-dark-gray: #3E3E3E;
     --color-dark-navy: #0F172A;
 
-    /* Mixed dark palette from design spec */
+    /* These are the colors used to create color-dark-navy which is created nga color */
     --mix-1: #020303;
     --mix-2: #364E66;
     --mix-3: #022440;
@@ -40,4 +44,528 @@ img {
 
     --font-display: "LINE Seed JP", sans-serif;
     --font-body: "ABeeZee", sans-serif;
+}
+
+/* Navigation Section (Mobile Version) */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background-color: var(--color-cyan);
+    color: var(--color-mint-light);
+    border-bottom: 2px solid var(--mix-3);
+    width: 100%;
+}
+
+.nav-toggle,
+.search-button {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 700;
+    padding: 4px 8px;
+}
+
+.nav {
+    display: none;
+    gap: 24px;
+    align-items: center;
+}
+
+.nav a {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: var(--color-dark-navy);
+    font-weight: 400;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.logo {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--color-mint-light);
+    text-align: center;
+}
+
+/* 6 Anime Worth Adding to Your Watchlist Header */
+
+.main-header {
+    background: var(--gradient-main);
+    padding: 28px 20px 36px;
+    border-bottom: 3px solid var(--mix-2);
+}
+
+.header-paragraph {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.main-header h2 {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--color-mint-light);
+    text-align: center;
+}
+
+.main-header p {
+    font-family: var(--font-body);
+    font-size: 20px;
+    line-height: 1.45;
+    color: var(--color-sky-blue);
+    text-align: left;
+}
+
+/* Anime Recommendations Part, Includes the Anime Poster, Genre, Title, Description */
+
+.recommendations-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.anime {
+    background-color: var(--color-teal);
+    padding: 24px 18px 28px;
+    border-bottom: 4px solid var(--mix-4);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.anime-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--color-mint-light);
+}
+
+.main-anime {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.poster-figure {
+    width: 100%;
+}
+
+.poster-figure img {
+    width: 100%;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.poster-figure figcaption {
+    font-size: 12px;
+    color: var(--color-sky-blue);
+    margin-top: 6px;
+}
+
+.anime-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.anime-genre {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-sky-blue);
+}
+
+.anime-description {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--color-mint-light);
+}
+
+/* Anime Gallery Part */
+
+.gallery-section {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.gallery {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: var(--color-sky-blue);
+    width: 100%;
+}
+
+.gallery::before,
+.gallery::after {
+    content: "";
+    flex: 1;
+    border-top: 1px dashed var(--color-sky-blue);
+}
+
+.main-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.gallery-image img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.gallery-image figcaption {
+    font-size: 10px;
+    color: var(--color-sky-blue);
+    margin-top: 4px;
+}
+
+/* About Me Part, Includes the Contents Inside the About Me Section */
+
+.about-section {
+    padding: 32px 16px;
+    background-color: var(--color-teal);
+    display: flex;
+    justify-content: center;
+}
+
+.about-me {
+    width: 100%;
+    max-width: 680px;
+    background-color: #17A2B8;
+    border: 3px solid var(--color-dark-navy);
+    box-shadow: 6px 6px 0 var(--mix-3);
+}
+
+.about-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-cyan);
+    padding: 8px 10px;
+    border-bottom: 2px solid var(--color-dark-navy);
+}
+
+.about {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--color-dark-navy);
+    background-color: #FFFFFF;
+    border: 2px solid var(--color-dark-navy);
+    padding: 4px 12px;
+}
+
+.about-main {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-top {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.name-age-birth {
+    background-color: #5C5F66;
+    border: 2px solid var(--color-dark-navy);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--color-mint-light);
+    font-size: 12px;
+}
+
+.job {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.content-creator {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-dark-navy);
+    background-color: #48B5B5;
+    border: 2px solid var(--color-dark-navy);
+    padding: 8px 14px;
+}
+
+.lists {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+.liked-list {
+    border: 2px solid var(--color-dark-navy);
+    background-color: #20A39E;
+}
+
+.liked-list h3 {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-dark-navy);
+    background-color: #56CFE1;
+    padding: 8px 12px;
+    border-bottom: 2px solid var(--color-dark-navy);
+    text-align: center;
+}
+
+.liked-list ul {
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--color-dark-navy);
+    font-size: 12px;
+}
+
+.liked-list li::before {
+    content: "• ";
+    font-weight: 700;
+}
+
+.about-socials {
+    background-color: #9BC4BE;
+    border: 2px solid var(--color-dark-navy);
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.about-socials a {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Mobile Footer Part */
+
+.footer-section {
+    background-color: var(--color-dark-gray);
+    color: var(--color-mint-light);
+    padding: 24px 18px 28px;
+    border-top: 3px solid var(--mix-1);
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.footer-lists h2 {
+    font-family: var(--font-display);
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--color-mint-light);
+    margin-bottom: 8px;
+}
+
+.footer-lists ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.footer-lists li,
+.footer-lists p {
+    font-family: var(--font-body);
+    font-size: 10px;
+    color: var(--color-sky-blue);
+    line-height: 1.4;
+}
+
+.footer-lists a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 10px;
+    color: var(--color-sky-blue);
+}
+
+/* Desktop Media Query
+to make the layout match both the mobile and desktop, kay mobile man ato gi una, ato ni gamiton para ma fit sa desktop */
+
+@media screen and (min-width: 1024px) {
+    body {
+        font-size: 24px;
+    }
+
+/* Desktop Navigation */
+    .site-header {
+        padding: 14px 48px;
+    }
+
+    .nav-toggle {
+        display: none;
+    }
+
+    .nav {
+        display: flex;
+    }
+
+    .logo {
+        font-size: 35px;
+    }
+
+/*   Desktop 6 Anime Worth Adding to Your Watchlist Header  */
+    .main-header {
+        padding: 56px 80px;
+    }
+
+    .main-header h2 {
+        font-family: var(--font-body);
+        font-size: 36px;
+        font-weight: 400;
+    }
+
+    .main-header p {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    /* Desktop Recommendations Part */
+    .anime {
+        padding: 280px 80px 280px;
+        gap: 20px;
+    }
+
+    .anime-title {
+        font-size: 24px;
+    }
+
+    .main-anime {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 32px;
+    }
+
+    .poster-figure {
+        flex: 0 0 420px;
+    }
+
+    .anime-info {
+        flex: 1;
+        gap: 10px;
+    }
+
+    .anime-genre {
+        font-size: 20px;
+    }
+
+    .anime-description {
+        font-size: 24px;
+        line-height: 1.45;
+    }
+
+    /* Desktop Anime Gallery Part */
+    .gallery {
+        font-size: 20px;
+        padding: 75px 80px
+    }
+
+    .main-gallery {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+    }
+
+    .gallery-image figcaption {
+        font-size: 14px;
+    }
+
+    /* Desktop About Me Section */
+    .about-section {
+        padding: 56px 80px;
+    }
+
+    .about-me {
+        max-width: 780px;
+    }
+
+    .about {
+        font-size: 30px;
+        padding: 6px 20px;
+    }
+
+    .about-top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .name-age-birth {
+        font-size: 18px;
+        padding: 16px;
+        min-width: 240px;
+    }
+
+    .content-creator {
+        font-size: 24px;
+        padding: 12px 24px;
+    }
+
+    .lists {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .liked-list h3 {
+        font-size: 20px;
+    }
+
+    .liked-list ul {
+        font-size: 18px;
+    }
+
+    /* Desktop Footer */
+    .footer-section {
+        padding: 40px 80px 36px;
+    }
+
+    .footer {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 28px;
+    }
+
+    .footer-lists h2 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .footer-lists li,
+    .footer- p {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .copyright {
+        font-size: 14px;
+        margin-top: 32px;
+    }
 }
