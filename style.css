@@ -3,3 +3,41 @@
     margin: 0;
     padding: 0;
 }
+
+body {
+    font-family: "ABeeZee", sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #EFFFFD;
+    background-color: #438E8A;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+:root {
+    --color-cyan: #38BDF8;
+    --color-sky-blue: #C1E0FF;
+    --color-mint-light: #EFFFFD;
+    --color-teal: #438E8A;
+    --color-dark-gray: #3E3E3E;
+    --color-dark-navy: #0F172A;
+
+    /* Mixed dark palette from design spec */
+    --mix-1: #020303;
+    --mix-2: #364E66;
+    --mix-3: #022440;
+    --mix-4: #2A3738;
+    --mix-5: #001139;
+
+    --gradient-main: linear-gradient(180deg, var(--mix-5) 0%, var(--mix-3) 45%, var(--mix-4) 100%);
+    --gradient-second: linear-gradient(90deg, var(--mix-1), var(--mix-2), var(--mix-4));
+
+    --font-display: "LINE Seed JP", sans-serif;
+    --font-body: "ABeeZee", sans-serif;
+}
